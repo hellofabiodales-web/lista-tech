@@ -30,12 +30,13 @@ nav button{font:800 16px/1 "Barlow Condensed",sans-serif;text-transform:uppercas
 nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 nav input{flex:1 1 180px;height:44px;font:500 16px Barlow,sans-serif;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:transparent;color:inherit}
 :focus-visible{outline:3px solid #e8a91c;outline-offset:2px}
-section{--c:#c9e2c1;--t:#141214;background:var(--c);color:var(--t);padding:28px 0 28px;background-image:radial-gradient(#0000001a 1px,transparent 1.2px);background-size:6px 6px}
-section.p{--c:#5a1d45;--t:#f3eee6;background-image:radial-gradient(#ffffff12 1px,transparent 1.2px)}
-section.m{--c:#e5ab22}
-section{scroll-margin-top:64px}
-section .pill{background:#141214;color:#f3eee6}
-section.p .pill{background:#f3eee6;color:#5a1d45}
+section{--c:var(--bg);--t:var(--ink);background:var(--c);color:var(--t);padding:28px 0 28px;border-top:2px solid var(--line)}
+section:first-of-type{border-top:0}
+main.f section{--c:#b4daf2;--t:#141214;border:0;background-image:radial-gradient(#0000001a 1px,transparent 1.2px);background-size:6px 6px;min-height:70vh}
+main.f section.p{--c:#5a1d45;--t:#f3eee6;background-image:radial-gradient(#ffffff12 1px,transparent 1.2px)}
+main.f section.m{--c:#e5ab22}
+main.f section .pill{background:#141214;color:#f3eee6}
+main.f section.p .pill{background:#f3eee6;color:#5a1d45}
 section .pill{transform:rotate(-2deg)}
 h2{font-size:clamp(30px,4vw,42px);margin:16px 0 14px}
 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));column-gap:32px}
@@ -299,7 +300,7 @@ function nav(){
   $("#nav").innerHTML=b+`<button id="chic" aria-pressed="${chic}">Chicche</button><input type="search" id="q" placeholder="Cerca" aria-label="Cerca prodotto" value="${esc(q)}">`;
 }
 function list(){
-  $("#out").innerHTML=T.map((t,ti)=>{
+  $("#out").classList.toggle("f",tier!=="all");$("#out").innerHTML=T.map((t,ti)=>{
     if(tier!=="all"&&t.id!==tier)return"";
     const rows=t.items.map((i,n)=>[i,n+1]).filter(([i])=>(!chic||i[4])&&(!q||(i[0]+" "+i[2]+" "+i[3]).toLowerCase().includes(q))).map(([i,n])=>`<li><span class="im"><b>${n}</b>${IMG[i[0]]?`<img src="img/${IMG[i[0]].f}" alt="" loading="lazy">`:""}</span><a href="${IMG[i[0]]&&IMG[i[0]].a?"https://www.amazon.it/dp/"+IMG[i[0]].a:url(i[0])}" target="_blank" rel="noopener">${esc(i[0])}${i[4]?'<span class="ch">Chicca</span>':""}</a><span class="pr">${i[1]} €</span><p>${esc(i[2])}</p></li>`).join("");
     return `<section class="${cls[ti]}" id="${t.id}"><div class="w"><span class="pill">Parte ${nums[ti]}</span><h2 class="d">${t.k}</h2>${rows?`<ol>${rows}</ol>`:`<p class="empty">Nessun prodotto</p>`}</div></section>`;
