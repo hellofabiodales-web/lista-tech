@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#efe9df">
+<meta name="description" content="210 prodotti tech e regali da Amazon in tre fasce di prezzo: sotto 50, sotto 100 e sotto 150 €.">
+<meta property="og:title" content="210 prodotti tech da Amazon">
+<meta property="og:description" content="Sotto 50 · sotto 100 · sotto 150 €">
+<meta property="og:type" content="website">
+<title>210 prodotti tech da Amazon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800;900&family=Barlow:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe9df,#151314);--ink:light-dark(#141214,#f1ebe1);--mut:light-dark(#6d665d,#a39c92);--line:light-dark(#d9d1c4,#2a2628)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip}
+.d{font-family:"Barlow Condensed","DIN Condensed","Arial Narrow",sans-serif;font-weight:900;line-height:.9;text-transform:uppercase;margin:0;letter-spacing:-.005em}
+.w{max-width:1180px;margin:0 auto;padding:0 20px}
+.pill{display:inline-block;background:#141214;color:#f1ebe1;font:800 15px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;padding:7px 12px 6px;border-radius:999px;letter-spacing:.02em}
+header{padding:48px 0 36px;background-image:radial-gradient(light-dark(#0000000d,#ffffff0a) 1px,transparent 1.2px);background-size:6px 6px}
+header .pill{transform:rotate(-2deg);position:relative;z-index:1}
+h1{font-size:clamp(64px,15vw,184px);margin-top:24px}
+h1 span{display:block}
+header p{margin:14px 0 0;font:800 clamp(20px,3vw,28px)/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--mut)}
+nav{position:sticky;top:0;-webkit-backdrop-filter:none;z-index:3;background:var(--bg);border-block:1px solid var(--line)}
+nav .w{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-block:10px}
+nav button{font:800 16px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;padding:0 16px;height:44px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+nav input{flex:1 1 180px;height:44px;font:500 16px Barlow,sans-serif;padding:0 16px;border-radius:999px;border:2px solid var(--line);background:transparent;color:inherit}
+:focus-visible{outline:3px solid #e8a91c;outline-offset:2px}
+section{--c:#1d3fcf;--t:#f3eee6;background:var(--c);color:var(--t);padding:44px 0 40px;background-image:radial-gradient(#ffffff12 1px,transparent 1.2px);background-size:6px 6px}
+section.p{--c:#5a1d45}
+section.m{--c:#e5ab22;--t:#141214;background-image:radial-gradient(#0000001a 1px,transparent 1.2px)}
+section .pill{transform:rotate(-2deg)}
+section.m .pill{background:#141214}
+h2{font-size:clamp(56px,11vw,132px);margin:22px 0 22px}
+ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));column-gap:32px}
+li{display:grid;grid-template-columns:76px minmax(0,1fr) auto;grid-template-rows:auto 1fr;gap:2px 14px;padding:14px 0;align-items:start;border-top:1.5px solid color-mix(in srgb,var(--t) 28%,transparent)}
+li .im{grid-row:1/3;width:76px;height:76px;border-radius:14px;background:#fff;display:grid;place-items:center;overflow:hidden;position:relative}li .im img{width:100%;height:100%;object-fit:contain;padding:6px}li .im:has(img) b{display:none}li .im:not(:has(img)) b{position:static;font-size:26px;opacity:.35}li .im b{position:absolute;left:5px;top:4px;font:800 12px/1 "Barlow Condensed",sans-serif;color:#141214;opacity:.55}
+li a{color:inherit;font-weight:600;text-decoration:none;font-size:16.5px;line-height:1.3}
+li a:hover{text-decoration:underline}
+li .pr{font:900 24px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+li p{grid-column:2/4;align-self:start;margin:0;font-size:14.5px;opacity:.75}
+li .ch{display:inline-block;background:var(--t);color:var(--c);font:800 12px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;padding:4px 7px 3px;border-radius:999px;margin-left:6px;vertical-align:2px;letter-spacing:.03em}
+.empty{opacity:.75;margin:0}
+footer{padding:28px 0 40px;font:800 18px/1.2 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--mut)}
+@media(max-width:600px){
+.w{padding:0 16px}
+header{padding:28px 0 22px}
+h1{font-size:clamp(52px,16vw,72px);margin-top:22px}
+header p{font-size:19px}
+nav .w{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-block:8px;-webkit-overflow-scrolling:touch}
+nav .w::-webkit-scrollbar{display:none}
+nav button{flex:none;padding:0 14px;height:40px;font-size:15px}
+nav input{flex:0 0 150px;height:40px}
+section{padding:30px 0 26px}
+h2{font-size:clamp(48px,15vw,64px);margin:22px 0 12px}
+li{grid-template-columns:64px minmax(0,1fr) auto;gap:2px 12px;padding:12px 0}
+li .im{width:64px;height:64px;border-radius:12px}
+li a{font-size:16px}
+li .pr{font-size:21px}
+li p{grid-column:2/4;font-size:14px;line-height:1.4}
+footer{font-size:16px}
+}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <span class="pill">Lista · dicembre 2026</span>
+  <h1 class="d"><span id="cnt">210 prodotti</span><span>tech da Amazon</span></h1>
+  <p>Sotto 50 · sotto 100 · sotto 150 €</p>
+</div></header>
+<nav><div class="w" id="nav"></div></nav>
+<main id="out"></main>
+<footer><div class="w">Prezzi Amazon.it di dicembre 2026, cambiano con le offerte</div></footer>
+<script>
+{
+const T=[{"id":"t50","k":"Sotto 50 €","s":"","items":[["Portachiavi tasto meccanico",12,"Uno switch da tastiera vero da cliccare, per chi ama le tastiere","Regalo",1],
+["Tester USB-C con display",15,"Mostra watt, volt e ampere: scopri quale caricatore è lento","Chicca",1],
+["Casio F-91W",15,"L'orologio digitale più famoso al mondo, batteria per 7 anni","Regalo",1],
+["Kodak FunSaver usa e getta",15,"Fotocamera a pellicola da 27 scatti con flash, per feste e viaggi","Foto",0],
+["iFixit Moray kit cacciaviti",16,"32 punte di precisione per aprire telefoni e console","Attrezzi",1],
+["Mini tastiera macro 3 tasti",17,"Tre tasti programmabili per copia, incolla e scorciatoie","Scrivania",1],
+["Govee striscia LED RGBIC",17,"Colori diversi lungo la striscia, si sincronizza con la musica","Luci",0],
+["SwitchBot Bot",18,"Braccetto che preme fisicamente qualsiasi interruttore o pulsante","Chicca",1],
+["Soundcore P20i",18,"Auricolari con bassi pieni e 30 ore con la custodia","Audio",0],
+["Tapo C200 telecamera Wi-Fi",18,"Ruota a 360°, visione notturna, salva su microSD","Casa smart",0],
+["Razer DeathAdder Essential",19,"Mouse da gaming leggero ed ergonomico","Gaming",0],
+["Telecomando Bluetooth ad anello",20,"Scorre TikTok, Reels e pagine Kindle senza toccare lo schermo","Chicca",1],
+["Tamagotchi Original",20,"Il cucciolo digitale degli anni '90, uguale a quello di allora","Regalo",1],
+["Redmi Buds 6 Active",20,"Auricolari Bluetooth economici con app e tasti touch","Audio",0],
+["Xiaomi termometro igrometro 2 (3 pezzi)",20,"Temperatura e umidità di ogni stanza sul telefono","Casa smart",0],
+["Organizer cavi da viaggio",20,"Custodia per caricatori, cavi e power bank, tutto in ordine nello zaino","Regalo",0],
+["Ulanzi VL49 luce LED",20,"Luce tascabile ricaricabile da attaccare al telefono","Video",0],
+["Tapo L530 lampadina smart (2 pezzi)",20,"Luce colorata e bianca dimmerabile, comandi da app e voce","Luci",0],
+["Niimbot D110 etichettatrice",21,"Etichette Bluetooth per cavi, barattoli e scatole, con app","Casa",1],
+["SwitchBot Hub Mini",23,"Telecomando infrarossi universale per condizionatore e TV dal telefono","Casa smart",0],
+["Sveglia con ricarica wireless",23,"Orario sul comodino e telefono in carica senza cavo","Casa",0],
+["Tracker formato carta Find My",25,"Spesso come una carta di credito, sta nel portafoglio, ricaricabile","Tracker",1],
+["Xiaomi cacciavite elettrico di precisione",25,"24 punte magnetiche per telefoni, console e occhiali","Attrezzi",1],
+["8BitDo Micro",25,"Controller grande come un portachiavi, per Switch, telefono e scorciatoie","Gaming",1],
+["Mini cabinato arcade Pac-Man",25,"Sala giochi in miniatura funzionante da tenere sulla scrivania","Regalo",1],
+["Lampada Pac-Man Paladone",25,"Lampada a forma di fantasmini Pac-Man che cambia colore","Regalo",1],
+["Anker Nano caricatore 30W",25,"Piccolo come un dado, ricarica veloce iPhone e iPad","Ricarica",0],
+["Supporto MagSafe da scrivania",25,"Il telefono in piedi accanto al monitor, perfetto per StandBy","Scrivania",0],
+["Logitech Pebble Mouse 2",25,"Mouse sottile e silenzioso, su tre dispositivi","Scrivania",0],
+["Tappetino da scrivania in feltro",25,"Copre la scrivania intera, mouse e tastiera scorrono meglio","Regalo",0],
+["Ulanzi treppiede selfie stick con telecomando",25,"Bastone, treppiede e scatto remoto in uno","Video",0],
+["Lampada da collo ricaricabile",25,"Luce da collo per leggere a letto senza svegliare nessuno","Regalo",0],
+["Supporto cuffie da scrivania con hub USB",25,"Appendi le cuffie e hai due porte USB in più sulla scrivania","Scrivania",0],
+["Scaldatazza USB",25,"Piastra che tiene caldo il caffè sulla scrivania","Regalo",0],
+["Caricatore Apple Watch portachiavi",25,"Mini batteria magnetica per ricaricare l'orologio in viaggio","Ricarica",0],
+["Supporto laptop pieghevole in alluminio",25,"Alza lo schermo all'altezza degli occhi, si chiude in borsa","Scrivania",0],
+["Logitech Signature M650",26,"Mouse silenzioso e comodo, 2 anni con una pila","Scrivania",0],
+["Logitech Brio 300",28,"Webcam Full HD con copriobiettivo e luce automatica","Scrivania",0],
+["Ring Intercom Audio",29,"Rende smart il citofono: apri il portone dal telefono","Casa smart",1],
+["HyperX Cloud Stinger 2",29,"Cuffie gaming leggere con microfono che si muta alzandolo","Gaming",0],
+["Rocketbook Core",30,"Quaderno riutilizzabile: scrivi a penna, salvi le pagine nel cloud, cancelli con un panno","Regalo",1],
+["Olight i1R 2 Pro",30,"Torcia da portachiavi da 180 lumen ricaricabile","Chicca",1],
+["Xiaomi Body Composition Scale S400",30,"Bilancia con peso, massa grassa e frequenza cardiaca","Salute",0],
+["Ugreen hub USB-C 7-in-1",30,"HDMI 4K, USB, lettore SD e ricarica per il portatile","Scrivania",0],
+["ESR supporto auto MagSafe",30,"Sulla bocchetta dell'aria, il telefono si attacca al volo","Auto",0],
+["SanDisk Extreme microSD 256 GB",30,"Veloce abbastanza per action cam, droni e Switch","Memoria",0],
+["Boya microfono wireless per smartphone",30,"Due clip senza filo, audio pulito per reel e interviste","Video",0],
+["Joby GorillaPod",30,"Treppiede con zampe flessibili, si aggancia a pali e rami","Video",0],
+["Radio a manovella con torcia e power bank",32,"Radio, luce e ricarica telefono anche senza corrente","Chicca",1],
+["Microscopio digitale USB",35,"Ingrandisce fino a 1000× e mostra tutto sul computer o sul telefono","Chicca",1],
+["Raspberry Pi Zero 2 W kit",35,"Mini computer per blocca-pubblicità, retrogaming e progetti","Maker",1],
+["Proiettore cielo stellato",35,"Stelle e nebulose sul soffitto della camera, con timer","Regalo",1],
+["Penna 3D ricaricabile",35,"Disegni in aria oggetti di plastica, filamenti inclusi","Regalo",1],
+["Apple AirTag",35,"Ritrova chiavi, zaino e valigia con Dov'è","Tracker",0],
+["Baseus power bank magnetica 10000 mAh",35,"Si attacca dietro l'iPhone con MagSafe","Ricarica",0],
+["ThermoPro termometro Bluetooth",35,"Sonda da cucina che manda la temperatura al telefono","Casa",0],
+["CMF Buds Pro 2",36,"Auricolari con cancellazione del rumore e rotella sulla custodia","Audio",0],
+["JBL Tune 520BT",38,"Cuffie on-ear leggere con 57 ore di batteria","Audio",0],
+["Logitech Lift",38,"Mouse verticale: polso in posizione naturale tutto il giorno","Scrivania",0],
+["Anker Prime caricatore 100W",39,"Tre porte, compatto, ricarica portatile e telefono insieme","Ricarica",0],
+["Elegoo kit Arduino starter",40,"Sensori, led e motori per imparare l'elettronica con progetti guidati","Maker",1],
+["Logitech K380s",40,"Tastiera Bluetooth compatta, passa da Mac a iPad con un tasto","Scrivania",0],
+["Xiaomi lampada da scrivania LED 1S",40,"Temperatura colore regolabile, si comanda con app e voce","Scrivania",0],
+["Pellicola Instax Mini 50 foto",40,"Scorta di pellicola per Instax Mini e Mini Link","Foto",0],
+["Blink Mini 2",44,"Telecamera da interni piccola con faretto e avvisi","Casa smart",0],
+["Amazon Echo Spot",44,"Sveglia smart con schermo rotondo e Alexa","Casa smart",0],
+["Xiaomi compressore portatile 2",45,"Gonfia gomme di auto, bici e palloni, si ferma da solo alla pressione","Chicca",1],
+["Amazon Echo Pop",45,"Alexa compatto per luci, timer e musica in cameretta","Casa smart",0],
+["ESR caricatore 3-in-1 pieghevole",45,"iPhone, Apple Watch e AirPods in uno, chiuso sta in tasca","Ricarica",0],
+["GAN cubo di Rubik smart",46,"Cubo Bluetooth: l'app segue le mosse e ti insegna a risolverlo","Regalo",1],
+["Tribit StormBox Micro 2",47,"Cassa da bici o zaino con cinghia e funzione powerbank","Audio",0],
+["Controller Xbox Wireless",47,"Il controller Xbox per console, PC e telefono","Gaming",0],
+["Xiaomi Smart Band 10",49,"Schermo AMOLED, sonno, battito e due settimane di batteria","Indossabili",0],
+["JBL Go 4",49,"Cassa tascabile impermeabile, si collega a una seconda","Audio",0],
+["Ulanzi TC001 orologio pixel",50,"Orologio LED in pixel art con meteo, notifiche e animazioni personalizzabili","Regalo",1],
+["Govee striscia neon",50,"Neon flessibile da sagomare sul muro, colori dall'app","Luci",1],
+["Soundcore Liberty 5",51,"Cancellazione del rumore che si adatta all'ambiente","Audio",0],
+["Govee Floor Lamp",53,"Lampada da terra d'angolo con colori che si muovono","Luci",1],
+["Tractive GPS per gatti",55,"Vedi dove va il gatto in tempo reale (serve abbonamento)","Animali",1],
+["SwitchBot Meter Pro CO2",55,"Misura CO2, temperatura e umidità: sai quando aprire la finestra","Casa smart",1]]},{"id":"t100","k":"Sotto 100 €","s":"","items":[["Xiaomi Monitor Light Bar",58,"Lampada da appoggiare sul monitor, illumina la scrivania senza riflessi","Scrivania",1],
+["Xiaomi Redmi Watch 5 Active",58,"Smartwatch con schermo grande e chiamate Bluetooth","Indossabili",0],
+["Soundcore Space One",58,"Cuffie over-ear con cancellazione del rumore e 40 ore","Audio",0],
+["Kodak Ektar H35 half-frame",59,"Fotocamera a pellicola mezzo formato: 72 scatti da un rullino da 36","Foto",1],
+["Sony WF-C710N",59,"Auricolari Sony con cancellazione del rumore e suono equilibrato","Audio",0],
+["8BitDo Ultimate 2",59,"Controller con sensori Hall che non derivano, dock di ricarica","Gaming",0],
+["Peak Design Tech Pouch",59,"Astuccio per cavi e accessori con tasche a fisarmonica","Regalo",0],
+["Logitech POP Keys",59,"Tastiera meccanica colorata con tasti emoji","Scrivania",0],
+["Sony DualSense",59,"Controller PS5 con vibrazione aptica, va anche su PC","Gaming",0],
+["Xiaomi Smart Pet Fountain 2",60,"Fontanella per gatti con filtro e avviso quando manca l'acqua","Animali",1],
+["LEGO Nintendo Game Boy",60,"Il Game Boy in mattoncini a grandezza reale, con cartucce da cambiare","Regalo",1],
+["Tamagotchi Uni",60,"Tamagotchi con Wi-Fi per incontrare quelli degli amici","Regalo",1],
+["Tapo P100 presa smart (4 pezzi)",61,"Accendi lampade e caricabatterie dall'app o con timer","Casa smart",0],
+["Shokz OpenMove",64,"Conduzione ossea: musica senza tappare le orecchie, per correre","Audio",1],
+["Fire TV Stick HD",64,"Rende smart qualsiasi TV con HDMI","TV",0],
+["Timemore bilancia da caffè",65,"Bilancia con timer per espresso e V60","Regalo",1],
+["Phomemo M02 Pro",66,"Stampa note, liste e foto in bianco e nero su rotolini adesivi","Chicca",1],
+["Logitech MX Anywhere 3S",68,"Mouse compatto che funziona anche sul vetro, clic silenziosi","Scrivania",0],
+["SwitchBot Curtain 3",69,"Apre e chiude le tende da sole all'alba, si monta sul binario","Chicca",1],
+["Kodak Printomatic",69,"Fotocamera digitale che stampa subito la foto, senza inchiostro","Regalo",1],
+["Amazon Echo Show 5",69,"Sveglia con schermo, meteo, videochiamate e telecamere","Casa smart",0],
+["Amazfit Bip 6",69,"Smartwatch con GPS, schermo AMOLED e due settimane di batteria","Indossabili",0],
+["Monitor portatile 15,6\" USB-C",69,"Secondo schermo da borsa, un cavo solo","Lavoro",0],
+["Apple Pencil USB-C",69,"Per appunti e disegno su iPad, si attacca al lato","Tablet",0],
+["Divoom Ditoo Pro",70,"Cassa Bluetooth a forma di tastiera retrò con schermo pixel art","Regalo",1],
+["Philips Hue Go",70,"Lampada portatile a batteria, colori e luce calda","Luci",1],
+["Ultimate Ears Wonderboom 4",72,"Cassa che galleggia, resiste a cadute e polvere","Audio",0],
+["Logitech MX Keys Mini",74,"Tastiera retroilluminata che si accende quando avvicini le mani","Scrivania",0],
+["Xiaomi Smart Air Purifier 4 Compact",74,"Purificatore con filtro HEPA e qualità dell'aria nell'app","Casa",0],
+["Sony WH-CH720N",74,"Cuffie over-ear leggere con cancellazione del rumore","Audio",0],
+["Anker 737 power bank 24.000 mAh",75,"140 W: ricarica anche il MacBook, display con la potenza","Ricarica",0],
+["Fujifilm Instax Mini 12",77,"L'istantanea più facile: esposizione automatica e modalità selfie","Foto",0],
+["Stylophone GEN X-2",79,"Sintetizzatore tascabile che si suona con la penna","Regalo",1],
+["Polaroid Go Gen 2",79,"La Polaroid più piccola, foto quadrate vere","Foto",0],
+["DJI Mic Mini",79,"Microfono wireless da 10 grammi, si collega diretto al telefono","Video",0],
+["Ring Videocitofono 2K",79,"Campanello con video: rispondi dal telefono anche fuori casa","Casa smart",0],
+["Tapo C425 telecamera da esterno",79,"A batteria, senza fili, visione notturna a colori","Casa smart",0],
+["Philips Hue starter kit (4 lampadine + bridge)",79,"Quattro lampadine colorate e bridge: routine, scene e sveglia con luce","Luci",0],
+["Marshall Major V",79,"Cuffie Marshall con oltre 100 ore di batteria","Audio",0],
+["Nothing Ear (3a)",79,"Cancellazione del rumore e custodia trasparente","Audio",0],
+["Samsung Galaxy Buds3 FE",79,"Auricolari Samsung con cancellazione del rumore","Audio",0],
+["LEGO Fotocamera Polaroid OneStep SX-70",80,"La Polaroid in mattoncini, con la foto che esce dalla fessura","Regalo",1],
+["Peak Design treppiede mobile",80,"Treppiede magnetico sottile per iPhone, sta nel portafoglio","Video",1],
+["Arturia MiniLab 3",84,"Tastiera MIDI compatta per fare musica sul computer","Regalo",1],
+["Fitbit Inspire 3",88,"Braccialetto per passi, sonno e battito, 10 giorni di batteria","Indossabili",0],
+["Belkin UltraCharge Pro 3-in-1 Qi2",89,"Ricarica magnetica veloce per iPhone, Apple Watch e AirPods","Ricarica",0],
+["Casio G-Shock DW-5600",89,"Il G-Shock quadrato classico, indistruttibile","Regalo",0],
+["Xiaomi Portable Photo Printer",90,"Stampa foto adesive 5×7,6 cm dal telefono, carta Zink senza inchiostro","Foto",1],
+["Govee Glide Hexa",92,"Esagoni luminosi da parete, componi la forma che vuoi","Luci",1],
+["Govee TV Backlight T2",93,"Telecamera che legge lo schermo e colora il muro dietro la TV","Luci",1],
+["Soundcore Sleep A20",94,"Auricoli minuscoli per dormire, coprono russare e rumori","Chicca",1],
+["Aqara Presence Sensor FP2",94,"Radar che capisce se sei nella stanza anche se stai fermo","Chicca",1],
+["Teenage Engineering PO-33 K.O!",95,"Campionatore tascabile con display LCD: registra e fai beat","Chicca",1],
+["Fujifilm Instax Mini 41",98,"Istantanea dal look classico con modalità ravvicinata","Foto",0],
+["Elgato Stream Deck Neo",99,"8 tasti con icone per scorciatoie, app e montaggio","Chicca",1],
+["Nintendo Alarmo",99,"Sveglia Nintendo con suoni dei giochi, si spegne quando ti alzi","Regalo",1],
+["Fujifilm Instax Mini Link 3",99,"Stampa foto Instax dal telefono, con modifiche nell'app","Foto",0],
+["CMF Watch 3 Pro",99,"Smartwatch di Nothing con GPS e design pulito","Indossabili",0],
+["Withings Body Smart",99,"Bilancia Wi-Fi con composizione corporea e sincronizzazione Salute","Salute",0],
+["Insta360 Flow 2 Pro",99,"Gimbal per telefono che segue il soggetto da solo","Video",0],
+["Logitech G Pro X Superlight 2",99,"Mouse da gaming da 60 grammi senza fili","Gaming",0],
+["Fujifilm Instax Square Link",99,"Stampa dal telefono in formato quadrato","Foto",0],
+["Bose SoundLink Flex (2ª gen)",99,"Cassa robusta che galleggia, voce chiara","Audio",0],
+["Divoom Pixoo 64",100,"Quadro LED 64×64: pixel art, orario e notifiche","Regalo",1],
+["Petlibro distributore cibo smart",100,"Pasti programmati per il gatto con telecamera opzionale","Animali",1],
+["LEGO Radio retrò",100,"Radio anni '70 in mattoncini con suoni veri e manopola che gira","Regalo",1],
+["8BitDo Retro Mechanical Keyboard",100,"Tastiera meccanica stile NES con due maxi-pulsanti programmabili","Chicca",1],
+["Backbone One",100,"Trasforma il telefono in una console portatile","Gaming",1],
+["Click & Grow Smart Garden 3",100,"Orto da cucina con luce LED, erbe fresche tutto l'anno","Regalo",1],
+["Kindle (base, 2024)",100,"E-reader leggero con luce regolabile, batteria per settimane","Lettura",0],
+["Kobo Nia",100,"E-reader Kobo base con prestito biblioteche","Lettura",0],
+["Rode NT-USB Mini",100,"Microfono da studio USB per podcast e voiceover","Audio",0],
+["GL.iNet Beryl AX",101,"Router da viaggio: Wi-Fi tuo e sicuro in hotel e Airbnb","Chicca",1],
+["Amazfit Active 2",101,"Smartwatch con GPS dual band e allenamenti","Indossabili",0],
+["Fitbit Charge 6",101,"Braccialetto con GPS, battito e Google Maps al polso","Indossabili",0],
+["JBL Flip 6",104,"Cassa da spiaggia impermeabile con bassi forti","Audio",0],
+["Canon Selphy CP1500",105,"Stampante foto 10×15 vera qualità, stampe che durano","Foto",0]]},{"id":"t150","k":"Sotto 150 €","s":"","items":[["Amazon Echo Show 8",109,"Schermo per cucina: ricette, telecamere, videochiamate","Casa smart",0],
+["tado termostato smart",109,"Termosifoni comandati dal telefono, scaldi solo le stanze che usi","Casa smart",0],
+["Raspberry Pi 500",110,"Un computer intero dentro una tastiera, basta collegarla alla TV","Maker",1],
+["Logitech MX Master 3S",110,"Il mouse da lavoro: rotella magnetica e tasti personalizzabili","Scrivania",0],
+["Keychron V1 Max",110,"Meccanica 75% wireless con manopola, tasti sostituibili","Scrivania",0],
+["Elgato Key Light Mini",110,"Pannello luce a batteria per call e video","Video",0],
+["Apple AirTag (4 pezzi)",110,"Chiavi, zaino, valigia e bici sempre localizzati","Tracker",0],
+["Philips Hue Iris",110,"Lampada d'atmosfera che illumina il muro di colore","Luci",0],
+["Hollyland Lark M2S",112,"Microfoni wireless invisibili con cancellazione del rumore","Video",0],
+["Fire TV Stick 4K Max",114,"4K, Wi-Fi 6E e Dolby Vision, avvio veloce","TV",0],
+["Xiaomi Robot Vacuum E5",115,"Robot aspirapolvere base con app e programmazione","Casa",0],
+["Polaroid Hi-Print 3x3",118,"Stampante a sublimazione per foto quadrate 7,6 cm dal telefono","Foto",0],
+["AirPods 4",119,"Senza gommini, con apertura su iPhone al volo","Audio",0],
+["Aqara Hub M3",119,"Centralina Matter per sensori e automazioni locali","Casa smart",0],
+["Govee Curtain Lights",120,"Tenda di LED dove disegni scritte e animazioni dall'app","Luci",1],
+["Logitech MX Keys S",120,"Tastiera retroilluminata comoda per scrivere tanto","Scrivania",0],
+["Ugreen Nexode 200W",120,"Sei porte per caricare tutta la scrivania da una presa","Ricarica",0],
+["Polaroid Now Gen 3",120,"La Polaroid classica con autofocus e doppia esposizione","Foto",0],
+["Philips Hue Gradient Lightstrip",121,"Striscia per TV con sfumature di più colori","Luci",0],
+["SwitchBot Lock Pro",125,"Serratura smart che si monta sopra la chiave, senza cambiare cilindro","Chicca",1],
+["Keychron K2 HE",127,"Tastiera meccanica wireless per Mac e Windows","Scrivania",0],
+["NuPhy Air75 V2",130,"Tastiera meccanica bassa e wireless, bellissima sulla scrivania","Scrivania",1],
+["Retroid Pocket Classic",130,"Console Android per retrogaming con formato Game Boy","Gaming",1],
+["Audio-Technica AT-LP60X",130,"Giradischi automatico, si collega a qualsiasi cassa","Regalo",1],
+["Samsung T9 SSD 1 TB",130,"2000 MB/s per editing video direttamente dal disco","Memoria",0],
+["Anker MagGo caricatore 3-in-1 Qi2",130,"Stazione da comodino per iPhone, Watch e AirPods","Ricarica",0],
+["Insta360 Link 2C",130,"Webcam 4K con zoom e modalità lavagna","Video",0],
+["Akaso Brave 7",130,"Action cam 4K con due schermi, impermeabile senza custodia","Video",0],
+["Xiaomi Robot Vacuum E10",130,"Aspira e lava, mappa e programmi dall'app","Casa",0],
+["Kodak Mini 3 Retro",130,"Stampante foto quadrata 7,6 cm dal telefono, stampe a colori che non sbiadiscono","Foto",0],
+["Logitech G502 X Plus",130,"Mouse da gaming wireless con switch ottici e luci RGB","Gaming",0],
+["Anbernic RG35XX H",133,"Console retro tascabile con schermo da 3,5\"","Gaming",1],
+["Philips Wake-up Light",133,"Simula l'alba per svegliarti con la luce invece della sveglia","Chicca",1],
+["Withings Sleep Analyzer",134,"Tappetino sotto il materasso che analizza il sonno","Chicca",1],
+["DJI Osmo Mobile 7P",140,"Gimbal con tracciamento e luce, si chiude in tasca","Video",0],
+["Fujifilm Instax Wide 400",140,"Istantanea con foto grandi il doppio, perfetta per gruppi e paesaggi","Foto",0],
+["JBL Charge 5",140,"Cassa potente che ricarica anche il telefono","Audio",0],
+["Kobo Clara BW",149,"E-reader impermeabile, compatibile con prestito biblioteche","Lettura",0],
+["Amazfit Helio Ring",150,"Anello smart per sonno e recupero, senza abbonamento","Chicca",1],
+["Anker SOLIX C300 DC",150,"Mini power station: ricarica tutto in campeggio o in blackout","Chicca",1],
+["Cricut Joy",150,"Taglia vinile ed etichette su misura dal telefono","Chicca",1],
+["Proiettore Yaber T2",150,"Proiettore portatile con cassa e batteria per il giardino","Chicca",1],
+["Evercade EXP",150,"Console retro con cartucce vere di giochi classici","Gaming",1],
+["LEGO Blocco ? Super Mario 64",150,"Il blocco ? che si apre e mostra i livelli di Mario 64","Regalo",1],
+["Xiaomi Watch S4",150,"Ghiera intercambiabile, eSIM nella versione 4G","Indossabili",0],
+["Elgato Stream Deck MK.2",150,"15 tasti LCD per OBS, montaggio e macro","Video",0],
+["TP-Link Deco X50 (2 pezzi)",150,"Wi-Fi mesh: copertura in tutta la casa con una sola rete","Casa",0],
+["Xiaomi Redmi Pad SE",150,"Tablet 11\" per film, ricette e bambini","Tablet",0],
+["Beats Solo 4",150,"Cuffie on-ear con 50 ore e audio spaziale","Audio",0],
+["Amazon Fire HD 10",150,"Tablet da 10\" per film, lettura e videochiamate","Tablet",0],
+["SanDisk Extreme Portable SSD 2 TB",150,"Due tera tascabili e resistenti agli urti","Memoria",0],
+["MEATER 2 Plus",159,"Sonda wireless dentro la carne, ti avvisa sul telefono quando è cotta","Chicca",1],
+["70mai Dash Cam M500",159,"Telecamera per auto 2,7K con GPS e controllo dall'app","Auto",0]]}];
+const IMG={"Xiaomi Portable Photo Printer": {"f": "1c508d030f.jpg", "a": "B08S3WD62C"}, "Phomemo M02 Pro": {"f": "cad2c33093.jpg", "a": "B0D6VRWZMB"}, "Niimbot D110 etichettatrice": {"f": "c6e59acfe0.jpg", "a": "B0CZ6WCHGF"}, "Kodak Ektar H35 half-frame": {"f": "656a9d3c51.jpg", "a": "B0B1J582SJ"}, "Apple AirTag": {"f": "75abd387ef.jpg", "a": ""}, "Tracker formato carta Find My": {"f": "c80a8568d8.jpg", "a": "B0HLPDDQ7X"}, "Xiaomi Smart Band 10": {"f": "1592b9b9b2.jpg", "a": "B0DYF82545"}, "Soundcore P20i": {"f": "899e7ff57f.jpg", "a": "B0BTYCRJSS"}, "JBL Go 4": {"f": "efe0634c06.jpg", "a": "B0CTNWBT1Z"}, "Tribit StormBox Micro 2": {"f": "3fd0d10ed1.jpg", "a": "B09Q59321N"}, "Fire TV Stick HD": {"f": "71b0836f5b.jpg", "a": "B0DJGCX6Q2"}, "Tapo P100 presa smart (4 pezzi)": {"f": "8647bf9ff4.jpg", "a": "B083FF167K"}, "Tapo C200 telecamera Wi-Fi": {"f": "e5952d74bf.jpg", "a": "B07XLML2YS"}, "Blink Mini 2": {"f": "0651c8ca66.jpg", "a": "B0F3BDBWK2"}, "SwitchBot Bot": {"f": "1eede376e4.jpg", "a": "B07B7NXV4R"}, "SwitchBot Hub Mini": {"f": "8480f656ef.jpg", "a": "B07TTH5TMW"}, "Govee striscia LED RGBIC": {"f": "22d99f5f8e.jpg", "a": "B09BR6MZK7"}, "Xiaomi Monitor Light Bar": {"f": "cc4e77a596.jpg", "a": "B08W2C5W59"}, "Logitech Signature M650": {"f": "624bc21a72.jpg", "a": "B07W6G822T"}, "Razer DeathAdder Essential": {"f": "33ff189149.jpg", "a": "B092R5MCB3"}, "HyperX Cloud Stinger 2": {"f": "eb73207b7c.jpg", "a": "B0BCFKG49M"}, "Lampada Pac-Man Paladone": {"f": "a739d910b6.jpg", "a": "B07M7LMDCJ"}, "GAN cubo di Rubik smart": {"f": "a7337fcb49.jpg", "a": "B0GDWF4B35"}, "Radio a manovella con torcia e power bank": {"f": "1ea7b82aad.jpg", "a": "B08V17BPBC"}, "JBL Tune 520BT": {"f": "c254672d77.jpg", "a": "B0C6SPNVF5"}, "Sveglia con ricarica wireless": {"f": "a269adcf21.jpg", "a": "B0H6M9PSN4"}, "iFixit Moray kit cacciaviti": {"f": "93253ce8e8.jpg", "a": "B08NWKMT8V"}, "Mini tastiera macro 3 tasti": {"f": "dcd61728d3.jpg", "a": "B0GL7YG52T"}, "Fujifilm Instax Mini 12": {"f": "c445ace3fc.jpg", "a": "B0BV38RWKK"}, "Fujifilm Instax Mini Link 3": {"f": "e86d38b460.jpg", "a": "B0DB8SQSRH"}, "Polaroid Go Gen 2": {"f": "123ea90a94.jpg", "a": "B0F8NNV12B"}, "Amazon Echo Show 5": {"f": "025f06c959.jpg", "a": "B0HJ2FG2C3"}, "Fire TV Stick 4K Max": {"f": "3a660bed63.jpg", "a": "B0CW4HD359"}, "Amazfit Bip 6": {"f": "2d4101b7a9.jpg", "a": "B0DYP9R6YT"}, "CMF Watch 3 Pro": {"f": "12c325df07.jpg", "a": "B0F66MS88R"}, "CMF Buds Pro 2": {"f": "d1a09cc629.jpg", "a": "B0F5B2D2YY"}, "Soundcore Liberty 5": {"f": "770073a8a2.jpg", "a": "B0DT4F2NM9"}, "Sony WF-C710N": {"f": "f41152e663.jpg", "a": "B0DZ6Z6T1C"}, "Shokz OpenMove": {"f": "f5fd04b7e5.jpg", "a": "B09BW29FJS"}, "Soundcore Sleep A20": {"f": "c2e06d3b9c.jpg", "a": "B0CRGR2TS5"}, "Teenage Engineering PO-33 K.O!": {"f": "18785446fe.jpg", "a": "B079M56Z4G"}, "Ultimate Ears Wonderboom 4": {"f": "67c8828e26.jpg", "a": "B0D3X3YKVF"}, "Logitech MX Anywhere 3S": {"f": "9f367aff3c.jpg", "a": "B07W4DGLY6"}, "Logitech MX Keys Mini": {"f": "ccba2532fe.jpg", "a": "B07W7KTTMZ"}, "Keychron K2 HE": {"f": "dd65699c01.jpg", "a": "B0H7D6FCV6"}, "Anker 737 power bank 24.000 mAh": {"f": "4e826b1f17.jpg", "a": "B09VPHVT2Z"}, "Anker Prime caricatore 100W": {"f": "99dc7db56d.jpg", "a": "B0DSVZ993Y"}, "Belkin UltraCharge Pro 3-in-1 Qi2": {"f": "62b3cb7120.jpg", "a": "B0FKHDLK9X"}, "DJI Mic Mini": {"f": "98bf64af2f.jpg", "a": "B0DDL8WGH5"}, "Logitech Brio 300": {"f": "1a3924ff7a.jpg", "a": "B07W4DHRYQ"}, "Elgato Stream Deck Neo": {"f": "160bf46ac0.jpg", "a": "B0FBS6X4NX"}, "Ring Videocitofono 2K": {"f": "d98b685ec8.jpg", "a": "B0FJJM9R3Z"}, "Tapo C425 telecamera da esterno": {"f": "db1eb1977f.jpg", "a": "B0CMCWXPFX"}, "Philips Hue starter kit (4 lampadine + bridge)": {"f": "009363b0e4.jpg", "a": "B0FJXZJ9N7"}, "Govee Glide Hexa": {"f": "0683d196fa.jpg", "a": "B0CM2773KK"}, "SwitchBot Curtain 3": {"f": "6ce099952e.jpg", "a": "B0F5QLDY8B"}, "Aqara Presence Sensor FP2": {"f": "c74f83e5e0.jpg", "a": "B0DG1XJM1P"}, "Xiaomi Smart Air Purifier 4 Compact": {"f": "cf7e3c8d42.jpg", "a": "B0B6FHKKHP"}, "Tractive GPS per gatti": {"f": "d91f9f00e7.jpg", "a": "B0GKGDZ726"}, "Withings Body Smart": {"f": "ff27adc49d.jpg", "a": "B0GKBJ6F7S"}, "Anbernic RG35XX H": {"f": "a7ad063798.jpg", "a": "B0CQSXPKQ6"}, "8BitDo Ultimate 2": {"f": "9312ae25d1.jpg", "a": "B0DR8Y5W6Z"}, "Monitor portatile 15,6\" USB-C": {"f": "534d3a7618.jpg", "a": "B0BYJ79PHH"}, "GL.iNet Beryl AX": {"f": "f69ee949a3.jpg", "a": "B0BPSGJN7T"}, "Insta360 Flow 2 Pro": {"f": "f6e728b8cc.jpg", "a": "B0F6CBMRBH"}, "Xiaomi Robot Vacuum E5": {"f": "c923ded4a9.jpg", "a": "B0D5RG1TQJ"}, "Peak Design Tech Pouch": {"f": "37c1ea4eb5.jpg", "a": "B0DCKB2ZJ3"}, "Hollyland Lark M2S": {"f": "3846a4e353.jpg", "a": "B0DNQ5D1H4"}, "Casio G-Shock DW-5600": {"f": "1973b97a67.jpg", "a": "B0CXF93PBF"}, "Logitech Lift": {"f": "0d500a30da.jpg", "a": ""}, "Logitech POP Keys": {"f": "b0485d548e.jpg", "a": ""}, "Amazon Echo Spot": {"f": "99dc02c1e7.jpg", "a": "B0C2S2J7JP"}, "Philips Hue Go": {"f": "f319347915.jpg", "a": "B07SQ2FZTK"}, "MEATER 2 Plus": {"f": "31120fbd4b.jpg", "a": "B0CP8BPXKR"}, "Sony WH-CH720N": {"f": "4d9b51fb60.jpg", "a": "B0BTDX26B2"}, "Marshall Major V": {"f": "79bca8bb91.jpg", "a": "B0D1VN2VB7"}, "JBL Flip 6": {"f": "f4f246a589.jpg", "a": "B09V7WS4PP"}, "Kodak Printomatic": {"f": "64cbbac2f6.jpg", "a": "B075WWSMFN"}, "Fitbit Inspire 3": {"f": "3b0e568bf1.jpg", "a": "B0B6WRPS2L"}, "Xiaomi Redmi Watch 5 Active": {"f": "71e1fa0291.jpg", "a": "B0DFZPR9Z4"}, "Govee Floor Lamp": {"f": "a676a2f9fc.jpg", "a": "B09TZMC8MZ"}, "Polaroid Hi-Print 3x3": {"f": "915b965cbd.jpg", "a": "B0GKHSJZK5"}, "Controller Xbox Wireless": {"f": "82910b8244.jpg", "a": "B0F2NCQYTX"}, "Sony DualSense": {"f": "e4e9845b88.jpg", "a": "B08H99BPJN"}, "Stylophone GEN X-2": {"f": "7a988cc146.jpg", "a": "B0FHKBRBXD"}, "Timemore bilancia da caffè": {"f": "a80237550f.jpg", "a": "B0GVY64MJ2"}, "Apple Pencil USB-C": {"f": "3b13661e94.jpg", "a": "B0CL7DZXB2"}, "Logitech G Pro X Superlight 2": {"f": "b045ddba1d.jpg", "a": "B07W5JKP66"}, "SwitchBot Meter Pro CO2": {"f": "fdb1a4cd09.jpg", "a": "B0DBVDWB6G"}, "Fujifilm Instax Mini 41": {"f": "1ed7acf218.jpg", "a": "B0DYVSGMT5"}, "Fujifilm Instax Square Link": {"f": "8622a794e8.jpg", "a": "B0BGY52ZF4"}, "Canon Selphy CP1500": {"f": "c27c4565e3.jpg", "a": "B0BBMX16RG"}, "Kobo Clara BW": {"f": "e99aea2815.jpg", "a": "B0CZXYV8GT"}, "AirPods 4": {"f": "7d49d9c252.jpg", "a": "B0HJB6SQS3"}, "Nothing Ear (3a)": {"f": "c1545fe4c5.jpg", "a": "B0GZW9B97V"}, "Soundcore Space One": {"f": "d3906fd742.jpg", "a": "B0C6KFZC9Z"}, "Bose SoundLink Flex (2ª gen)": {"f": "780fc064f4.jpg", "a": "B0D6WD2QSQ"}, "Amazon Echo Show 8": {"f": "90908f2a6b.jpg", "a": "B0DTQF1MQT"}, "SwitchBot Lock Pro": {"f": "5f37f4e3af.jpg", "a": "B0DB25T2KK"}, "Aqara Hub M3": {"f": "d0a10f6cbe.jpg", "a": "B0CWLHSKYC"}, "Philips Hue Gradient Lightstrip": {"f": "ff87893555.jpg", "a": "B08HV8R12K"}, "Govee TV Backlight T2": {"f": "365b2330f3.jpg", "a": "B0CN5JV3T1"}, "Philips Wake-up Light": {"f": "b588c32c5f.jpg", "a": "B08FHXWZPR"}, "Amazfit Active 2": {"f": "7810ed77bc.jpg", "a": "B0DSPVK9QJ"}, "Xiaomi Watch S4": {"f": "c15d06f442.jpg", "a": "B0FHWQ4SZP"}, "Fitbit Charge 6": {"f": "640434c101.jpg", "a": "B0CHN2F11G"}, "Withings Sleep Analyzer": {"f": "a91e1f940d.jpg", "a": "B084HS3HRD"}, "Samsung Galaxy Buds3 FE": {"f": "5aec4a9072.jpg", "a": "B0FJXYJBYM"}, "SanDisk Extreme Portable SSD 2 TB": {"f": "11b35bebe8.jpg", "a": "B08HN37XC1"}, "Arturia MiniLab 3": {"f": "74b2db987c.jpg", "a": "B0BGMNKCNT"}, "Ring Intercom Audio": {"f": "8920c9826c.jpg", "a": "B0CKGQ5913"}, "tado termostato smart": {"f": "5ad87c7c10.jpg", "a": "B0CWPHCWK6"}, "70mai Dash Cam M500": {"f": "031cd1a33d.jpg", "a": "B0B4D5HFFD"}, "Nintendo Alarmo": {"f": "f946e8142c.jpg", "a": "B0DKCB3SSG"}};
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const cls=["b","p","m"],nums=["01","02","03"],short=["50","100","150"];
+let tier="all",chic=false,q="";
+try{tier=localStorage.getItem("tier2")||"all"}catch(e){}
+const url=n=>"https://www.amazon.it/s?k="+encodeURIComponent(n);
+function nav(){
+  const b=[["all","Tutti"],...T.map((t,i)=>[t.id,"Sotto "+short[i]+" €"])].map(([id,k])=>`<button data-t="${id}" aria-pressed="${tier===id}">${k}</button>`).join("");
+  $("#nav").innerHTML=b+`<button id="chic" aria-pressed="${chic}">Chicche</button><input type="search" id="q" placeholder="Cerca" aria-label="Cerca prodotto" value="${esc(q)}">`;
+}
+function list(){
+  $("#out").innerHTML=T.map((t,ti)=>{
+    if(tier!=="all"&&t.id!==tier)return"";
+    const rows=t.items.map((i,n)=>[i,n+1]).filter(([i])=>(!chic||i[4])&&(!q||(i[0]+" "+i[2]+" "+i[3]).toLowerCase().includes(q))).map(([i,n])=>`<li><span class="im"><b>${n}</b>${IMG[i[0]]?`<img src="img/${IMG[i[0]].f}" alt="" loading="lazy">`:""}</span><a href="${IMG[i[0]]&&IMG[i[0]].a?"https://www.amazon.it/dp/"+IMG[i[0]].a:url(i[0])}" target="_blank" rel="noopener">${esc(i[0])}${i[4]?'<span class="ch">Chicca</span>':""}</a><span class="pr">${i[1]} €</span><p>${esc(i[2])}</p></li>`).join("");
+    return `<section class="${cls[ti]}" id="${t.id}"><div class="w"><span class="pill">Parte ${nums[ti]}</span><h2 class="d">${t.k}</h2>${rows?`<ol>${rows}</ol>`:`<p class="empty">Nessun prodotto</p>`}</div></section>`;
+  }).join("");
+}
+$("#cnt").textContent=T.reduce((a,t)=>a+t.items.length,0)+" prodotti";document.title=$("#cnt").textContent+" tech da Amazon";
+nav();list();
+$("#nav").addEventListener("click",e=>{
+  const b=e.target.closest("button");if(!b)return;
+  if(b.id==="chic"){chic=!chic;b.setAttribute("aria-pressed",chic)}
+  else{tier=b.dataset.t;try{localStorage.setItem("tier2",tier)}catch(e){};document.querySelectorAll("[data-t]").forEach(x=>x.setAttribute("aria-pressed",x.dataset.t===tier))}
+  list();
+});
+$("#nav").addEventListener("input",e=>{if(e.target.id==="q"){q=e.target.value.trim().toLowerCase();list()}});
+}
+</script>
+</body>
+</html>
