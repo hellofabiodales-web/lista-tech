@@ -41,7 +41,7 @@ section .pill{transform:rotate(-2deg)}
 h2{font-size:clamp(30px,4vw,42px);margin:16px 0 18px}
 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));column-gap:32px}
 li{display:grid;grid-template-columns:76px minmax(0,1fr) auto;grid-template-rows:auto 1fr;gap:2px 14px;padding:14px 0;align-items:start;border-top:1.5px solid color-mix(in srgb,var(--t) 28%,transparent)}
-li .im{grid-row:1/3;overflow:visible;width:76px;height:76px;border-radius:14px;background:#fff;display:grid;place-items:center;position:relative}li .im img{width:100%;height:100%;object-fit:contain;padding:6px;border-radius:inherit}li .im:has(img) b{display:none}li .im:not(:has(img)) b{position:static;font-size:26px;opacity:.35}li .im b{position:absolute;left:5px;top:4px;font:800 12px/1 "Barlow Condensed",sans-serif;color:#141214;opacity:.55}
+li .im{grid-row:1/3;overflow:visible;width:76px;height:76px;border-radius:14px;background:#fff;display:grid;place-items:center;position:relative}li .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:6px;border-radius:inherit;overflow:hidden}li .im:has(img) b{display:none}li .im:not(:has(img)) b{position:static;font-size:26px;opacity:.35}li .im b{position:absolute;left:5px;top:4px;font:800 12px/1 "Barlow Condensed",sans-serif;color:#141214;opacity:.55}
 li a{color:inherit;font-weight:600;text-decoration:none;font-size:16.5px;line-height:1.3}
 li a:hover{text-decoration:underline}
 li .pr{padding-left:6px;font:900 24px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
