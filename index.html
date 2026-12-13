@@ -23,6 +23,17 @@ body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.5 Barlow,sys
 header{padding:28px 0 22px;--snow:1;background-color:var(--bg);background-image:radial-gradient(circle at 12% 18%,#fff9 1.6px,transparent 2.4px),radial-gradient(circle at 34% 62%,#fff7 1.2px,transparent 2px),radial-gradient(circle at 58% 24%,#fff8 2px,transparent 2.8px),radial-gradient(circle at 76% 70%,#fff6 1.4px,transparent 2.2px),radial-gradient(circle at 90% 30%,#fff9 1.8px,transparent 2.6px),radial-gradient(circle at 46% 88%,#fff5 1.2px,transparent 2px),radial-gradient(light-dark(#0000000d,#ffffff0a) 1px,transparent 1.2px);background-size:220px 160px,180px 140px,260px 190px,200px 170px,240px 150px,210px 180px,6px 6px}
 header .pill{transform:rotate(-2deg);position:relative;z-index:1}
 header .pill.xmas{background:#c62f2f;color:#fff}
+header{position:relative;overflow:hidden}
+header .w{position:relative}
+header::after{content:'';position:absolute;left:0;right:0;bottom:0;height:26px;background:url("data:image/svg+xml,%3Csvg%20width%3D%22120%22%20height%3D%2226%22%20viewBox%3D%220%200%20120%2026%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Cpath%20d%3D%22M0%204Q30%2016%2060%204T120%204%22%20stroke%3D%22%236b6460%22%20stroke-width%3D%221.5%22%20fill%3D%22none%22/%3E%3Cg%3E%3Crect%20x%3D%2213%22%20y%3D%228%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%236b6460%22/%3E%3Cellipse%20cx%3D%2215.5%22%20cy%3D%2217%22%20rx%3D%224.5%22%20ry%3D%226.5%22%20fill%3D%22%23e8413c%22/%3E%3Crect%20x%3D%2243%22%20y%3D%228%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%236b6460%22/%3E%3Cellipse%20cx%3D%2245.5%22%20cy%3D%2217%22%20rx%3D%224.5%22%20ry%3D%226.5%22%20fill%3D%22%23f2c14e%22/%3E%3Crect%20x%3D%2273%22%20y%3D%228%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%236b6460%22/%3E%3Cellipse%20cx%3D%2275.5%22%20cy%3D%2217%22%20rx%3D%224.5%22%20ry%3D%226.5%22%20fill%3D%22%233fa66a%22/%3E%3Crect%20x%3D%22103%22%20y%3D%228%22%20width%3D%225%22%20height%3D%224%22%20fill%3D%22%236b6460%22/%3E%3Cellipse%20cx%3D%22105.5%22%20cy%3D%2217%22%20rx%3D%224.5%22%20ry%3D%226.5%22%20fill%3D%22%235aa9e6%22/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 0/120px 26px}
+header{padding-bottom:40px!important}
+header .pill.xmas{position:relative;overflow:visible;margin-top:14px}
+.hat{position:absolute;left:-14px;top:-24px;width:44px;height:36px;transform:rotate(-18deg)}
+.tree{position:absolute;right:20px;bottom:-8px;width:clamp(78px,14vw,120px);height:auto}
+@keyframes tw{50%{opacity:.35}}.tree .tw circle{animation:tw 2.4s ease-in-out infinite}.tree .tw circle:nth-child(2n){animation-delay:1.2s}
+@media(prefers-reduced-motion:reduce){.tree .tw circle{animation:none}}
+@media(max-width:600px){.tree{right:14px;bottom:auto;top:22px;width:62px}}
+
 h1{font-size:clamp(34px,4.5vw,48px);margin-top:16px}
 h1 span{display:block}
 header p{margin:8px 0 0;font:800 18px/1.1 "Barlow Condensed",sans-serif;text-transform:uppercase;color:var(--mut)}
@@ -40,7 +51,7 @@ main.f section.m{--c:#e5ab22}
 main.f section .pill{background:#141214;color:#f3eee6}
 main.f section.p .pill{background:#f3eee6;color:#5a1d45}
 section .pill{transform:rotate(-2deg)}
-h2{font-size:clamp(30px,4vw,42px);margin:16px 0 18px}
+h2{font-size:clamp(30px,4vw,42px);margin:4px 0 18px}
 ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));column-gap:32px}
 li{display:grid;grid-template-columns:76px minmax(0,1fr) auto;grid-template-rows:auto 1fr;gap:2px 14px;padding:14px 0;align-items:start;border-top:1.5px solid color-mix(in srgb,var(--t) 28%,transparent)}
 li:first-child{border-top:0;padding-top:4px}
@@ -62,7 +73,7 @@ nav .w::-webkit-scrollbar{display:none}
 nav button{flex:none;padding:0 14px;height:40px;font-size:15px}
 nav input{flex:0 0 150px;height:40px}
 section{padding:22px 0 20px}
-h2{font-size:30px;line-height:1;margin:14px 0 16px}
+h2{font-size:30px;line-height:1;margin:2px 0 14px}
 li{grid-template-columns:64px minmax(0,1fr) auto;gap:4px 12px;padding:14px 0 16px}
 li .im{width:64px;height:64px;border-radius:12px}
 li a{font-size:16px}
@@ -73,8 +84,8 @@ footer{font-size:13px}
 </style>
 </head>
 <body>
-<header><div class="w">
-  <span class="pill xmas">Regali di Natale 2026</span>
+<header><div class="w"><svg class="tree" viewBox="0 0 120 150" aria-hidden="true"><rect x="52" y="126" width="16" height="20" rx="3" fill="#7a4a2a"/><path d="M60 18 98 70H22z" fill="#2f7d4a"/><path d="M60 46 108 104H12z" fill="#2f7d4a"/><path d="M60 76 116 132H4z" fill="#276b3f"/><path d="M60 4l4.5 9.3 10.2 1.5-7.4 7.2 1.8 10.2L60 27.4l-9.1 4.8 1.8-10.2-7.4-7.2 10.2-1.5z" fill="#f2c14e"/><g class="tw"><circle cx="46" cy="62" r="4.5" fill="#e8413c"/><circle cx="72" cy="88" r="4.5" fill="#f2c14e"/><circle cx="38" cy="112" r="4.5" fill="#5aa9e6"/><circle cx="84" cy="118" r="4.5" fill="#e8413c"/><circle cx="60" cy="100" r="4.5" fill="#fff"/></g></svg>
+  <span class="pill xmas"><svg class="hat" viewBox="0 0 64 52" aria-hidden="true"><path d="M8 40C14 18 30 6 50 10c-6 6-8 16-6 26z" fill="#c62f2f"/><path d="M50 10c6 2 8 8 6 14" stroke="#c62f2f" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="56" cy="27" r="6" fill="#fff"/><rect x="2" y="36" width="50" height="12" rx="6" fill="#fff"/></svg>Regali di Natale 2026</span>
   <h1 class="d"><span id="cnt">193 prodotti</span><span>tech da Amazon</span></h1>
   <p>Sotto 50 · sotto 100 · sotto 150 €</p>
 </div></header>
@@ -100,7 +111,7 @@ function list(){
   $("#out").classList.toggle("f",tier!=="all");$("#out").innerHTML=T.map((t,ti)=>{
     if(tier!=="all"&&t.id!==tier)return"";
     const rows=t.items.map((i,n)=>[i,n+1]).filter(([i])=>(!chic||i[4])&&(!q||(i[0]+" "+i[2]+" "+i[3]).toLowerCase().includes(q))).map(([i,n])=>`<li><span class="im">${IMG[i[0]]?`<img src="img/${IMG[i[0]].f}" alt="" loading="lazy">`:`<b>${n}</b>`}${i[4]?'<span class="ch">Chicca</span>':""}</span><a href="${IMG[i[0]]&&IMG[i[0]].a?"https://www.amazon.it/dp/"+IMG[i[0]].a+"?tag="+TAG:url(i[0])}" target="_blank" rel="noopener">${esc(i[0])}</a><span class="pr">${i[1]} €</span><p>${esc(i[2])}</p></li>`).join("");
-    return `<section class="${cls[ti]}" id="${t.id}"><div class="w"><span class="pill">Parte ${nums[ti]}</span><h2 class="d">${t.k}</h2>${rows?`<ol>${rows}</ol>`:`<p class="empty">Nessun prodotto</p>`}</div></section>`;
+    return `<section class="${cls[ti]}" id="${t.id}"><div class="w"><h2 class="d">${t.k}</h2>${rows?`<ol>${rows}</ol>`:`<p class="empty">Nessun prodotto</p>`}</div></section>`;
   }).join("");
 }
 $("#cnt").textContent=T.reduce((a,t)=>a+t.items.length,0)+" prodotti";document.title=$("#cnt").textContent+" tech da Amazon";
