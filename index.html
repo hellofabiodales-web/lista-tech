@@ -81,13 +81,14 @@ li .pr{font-size:21px}
 li p{grid-column:2/4;font-size:14px;line-height:1.4}
 footer{font-size:13px}
 }
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+section{padding-top:20px}
 </style>
 </head>
 <body>
 <header><div class="w"><svg class="tree" viewBox="0 0 120 150" aria-hidden="true"><rect x="52" y="126" width="16" height="20" rx="3" fill="#7a4a2a"/><path d="M60 18 98 70H22z" fill="#2f7d4a"/><path d="M60 46 108 104H12z" fill="#2f7d4a"/><path d="M60 76 116 132H4z" fill="#276b3f"/><path d="M60 4l4.5 9.3 10.2 1.5-7.4 7.2 1.8 10.2L60 27.4l-9.1 4.8 1.8-10.2-7.4-7.2 10.2-1.5z" fill="#f2c14e"/><g class="tw"><circle cx="46" cy="62" r="4.5" fill="#e8413c"/><circle cx="72" cy="88" r="4.5" fill="#f2c14e"/><circle cx="38" cy="112" r="4.5" fill="#5aa9e6"/><circle cx="84" cy="118" r="4.5" fill="#e8413c"/><circle cx="60" cy="100" r="4.5" fill="#fff"/></g></svg>
   <span class="pill xmas"><svg class="hat" viewBox="0 0 64 52" aria-hidden="true"><path d="M8 40C14 18 30 6 50 10c-6 6-8 16-6 26z" fill="#c62f2f"/><path d="M50 10c6 2 8 8 6 14" stroke="#c62f2f" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="56" cy="27" r="6" fill="#fff"/><rect x="2" y="36" width="50" height="12" rx="6" fill="#fff"/></svg>Regali di Natale 2026</span>
   <h1 class="d"><span id="cnt">193 prodotti</span><span>tech da Amazon</span></h1>
-  <p>Sotto 50 · sotto 100 · sotto 150 €</p>
 </div></header>
 <nav><div class="w" id="nav"></div></nav>
 <main id="out"></main>
@@ -111,7 +112,7 @@ function list(){
   $("#out").classList.toggle("f",tier!=="all");$("#out").innerHTML=T.map((t,ti)=>{
     if(tier!=="all"&&t.id!==tier)return"";
     const rows=t.items.map((i,n)=>[i,n+1]).filter(([i])=>(!chic||i[4])&&(!q||(i[0]+" "+i[2]+" "+i[3]).toLowerCase().includes(q))).map(([i,n])=>`<li><span class="im">${IMG[i[0]]?`<img src="img/${IMG[i[0]].f}" alt="" loading="lazy">`:`<b>${n}</b>`}${i[4]?'<span class="ch">Chicca</span>':""}</span><a href="${IMG[i[0]]&&IMG[i[0]].a?"https://www.amazon.it/dp/"+IMG[i[0]].a+"?tag="+TAG:url(i[0])}" target="_blank" rel="noopener">${esc(i[0])}</a><span class="pr">${i[1]} €</span><p>${esc(i[2])}</p></li>`).join("");
-    return `<section class="${cls[ti]}" id="${t.id}"><div class="w"><h2 class="d">${t.k}</h2>${rows?`<ol>${rows}</ol>`:`<p class="empty">Nessun prodotto</p>`}</div></section>`;
+    return `<section class="${cls[ti]}" id="${t.id}"><div class="w"><h2 class="vh">${t.k}</h2>${rows?`<ol>${rows}</ol>`:`<p class="empty">Nessun prodotto</p>`}</div></section>`;
   }).join("");
 }
 $("#cnt").textContent=T.reduce((a,t)=>a+t.items.length,0)+" prodotti";document.title=$("#cnt").textContent+" tech da Amazon";
